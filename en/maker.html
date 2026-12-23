@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=3b4554cc-d5c9-49ad-92ed-3991536dd8a6
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Build your Arabic presentation now — Sard</title>
+<meta name="description" content="Type a topic or paste your document text and download a real PowerPoint file with Arabic right-to-left slides, connected letters and editable text.">
+<link rel="canonical" href="/en/maker.html">
+<link rel="stylesheet" href="/assets/style.css">
+<style>
+.maker{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:start}
+@media(max-width:860px){.maker{grid-template-columns:1fr}}
+.field{margin-bottom:16px}
+.field label{display:block;font-weight:700;margin-bottom:6px;font-size:15px}
+.field .hint{font-weight:400;color:#6b7280;font-size:13px}
+input[type=text],textarea,select{width:100%;box-sizing:border-box;padding:11px 13px;border:1px solid #d8dbe2;border-radius:10px;font:inherit;font-size:15px;background:#fff;color:#16213e}
+textarea{min-height:130px;resize:vertical;line-height:1.7}
+input:focus,textarea:focus,select:focus{outline:2px solid #c8a24a;border-color:#c8a24a}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.go{background:#16213e;color:#fff;border:0;border-radius:10px;padding:14px 26px;font:inherit;font-size:17px;font-weight:700;cursor:pointer;width:100%}
+.go:hover{background:#1b2a4a}
+.go[disabled]{opacity:.6;cursor:default}
+.panel{background:#f7f8fb;border:1px solid #e3e6ee;border-radius:14px;padding:22px;position:sticky;top:20px}
+.panel h3{margin:0 0 10px;font-size:19px}
+.outline{list-style:none;padding:0;margin:14px 0 0;max-height:340px;overflow:auto;font-size:14px}
+.outline li{padding:6px 0;border-bottom:1px solid #e8eaf1;display:flex;gap:10px}
+.outline li span.t{color:#8b93a7;font-size:12px;min-width:64px}
+.dl{display:inline-block;margin-top:16px;background:#c8a24a;color:#16213e;padding:12px 22px;border-radius:10px;font-weight:700;text-decoration:none}
+.note-sm{font-size:13px;color:#6b7280;line-height:1.7;margin-top:14px}
+.ok{background:#eaf5ee;border:1px solid #bfe0c8;color:#14532d;padding:10px 14px;border-radius:10px;font-size:14px;margin-bottom:14px}
+</style>
+</head>
+<body dir="ltr">
+<header><div class="wrap nav">
+  <a class='brand' href='/en/'>Sard<span> · slides</span></a>
+  <nav><a class='lnk' href='/en/samples'>Samples</a><a class='lnk' href='/en/maker'>Build yours</a><a class='lnk' href='/en/#pricing'>Pricing</a><a class='lnk' href='/ar/maker'>العربية</a></nav>
+</div></header>
+
+<div class="wrap" style="padding-top:34px;padding-bottom:60px">
+  <h1 style="font-size:34px;margin:0 0 8px">Build your Arabic presentation now</h1>
+  <p class="lead" style="margin:0 0 28px;max-width:660px">Type a topic, or paste the text of your document. The builder turns it into slides and downloads a real <b>.pptx</b> file — Arabic right-to-left, connected letters, editable text. No signup, nothing uploaded.</p>
+
+  <div class="maker">
+    <form id="f" autocomplete="off">
+      <div class="field">
+        <label for="topic">Topic <span class="hint">(one line is enough)</span></label>
+        <input type="text" id="topic" placeholder="e.g. Interior fit-out contractor for offices" required>
+      </div>
+      <div class="field">
+        <label for="text">Points or text from your file <span class="hint">(optional — one point per line)</span></label>
+        <textarea id="text" placeholder="Working in Cairo and Giza since 2015&#10;240 residential projects delivered&#10;35 engineers and site staff&#10;Average delivery 6 weeks"></textarea>
+      </div>
+      <div class="row2">
+        <div class="field">
+          <label for="kind">Deck type</label>
+          <select id="kind">
+            <option value="auto">Auto (from the topic)</option>
+            <option value="profile">Company profile</option>
+            <option value="pitch">Investor pitch</option>
+            <option value="plan">Business plan</option>
+            <option value="report">Report / results</option>
+            <option value="lesson">Lesson / training</option>
+            <option value="event">Event / conference</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="theme">Theme</label>
+          <select id="theme">
+            <option value="auto">Auto</option>
+            <option value="navy">Navy &amp; gold</option>
+            <option value="sand">Sand</option>
+            <option value="teal">Deep teal</option>
+            <option value="ocean">Ocean</option>
+            <option value="crimson">Crimson</option>
+            <option value="graphite">Graphite</option>
+          </select>
+        </div>
+      </div>
+      <div class="row2">
+        <div class="field">
+          <label for="author">Name or company</label>
+          <input type="text" id="author" placeholder="Elite Engineering">
+        </div>
+        <div class="field">
+          <label for="date">Date</label>
+          <input type="text" id="date" placeholder="December 2026">
+        </div>
+      </div>
+      <div class="field">
+        <label for="subtitle">One line under the title <span class="hint">(optional)</span></label>
+        <input type="text" id="subtitle" placeholder="Integrated engineering from design to handover">
+      </div>
+      <button class="go" type="submit" id="btn">Build and download</button>
+      <p class="note-sm">The file is built in your browser. Your topic and text are never sent to a server.</p>
+    </form>
+
+    <div class="panel">
+      <h3>Result</h3>
+      <div id="ok" class="ok" style="display:none"></div>
+      <p id="idle" style="color:#6b7280;font-size:14px;margin:0">Nothing built yet. Fill in the topic and press the button; the slide outline appears here before the download.</p>
+      <ol class="outline" id="outline"></ol>
+      <div id="dlwrap"></div>
+      <p class="note-sm">Review every slide before you send it. The builder arranges your own words; it does not invent numbers or results. For decks from full PDF/Word files, or custom design, email <a href="mailto:sardstudio59@gmail.com">sardstudio59@gmail.com</a>.</p>
+    </div>
+  </div>
+</div>
+
+<footer style="border-top:1px solid #e5e7ef;padding:26px 0;color:#8b93a7;font-size:13px">
+  <div class="wrap">Sard · Arabic presentations — <a href='/en/samples'>10 samples</a> · <a href='/en/'>Home</a></div>
+</footer>
+
+<script src="/assets/widths.js"></script>
+<script src="/assets/tpl.js"></script>
+<script src="/assets/sard.js"></script>
+<script src="/assets/sard-render.js"></script>
+<script src="/assets/sard-pack.js"></script>
+<script>
+(function(){
+  var TYPES = {title:"Cover", agenda:"Contents", section:"Section", bullets:"Points", stats:"Numbers", closing:"Closing"};
+  var lastUrl = null;
+  document.getElementById('f').addEventListener('submit', function(e){
+    e.preventDefault();
+    var btn = document.getElementById('btn');
+    btn.disabled = true; btn.textContent = "Building…";
+    setTimeout(function(){
+      try {
+        var out = Sard.generate({
+          topic: document.getElementById('topic').value,
+          text: document.getElementById('text').value,
+          kind: document.getElementById('kind').value,
+          theme: document.getElementById('theme').value,
+          lang: 'en',
+          author: document.getElementById('author').value,
+          date: document.getElementById('date').value,
+          subtitle: document.getElementById('subtitle').value
+        });
+        var blob = new Blob([out.bytes], {type:'application/vnd.openxmlformats-officedocument.presentationml.presentation'});
+        if (lastUrl) URL.revokeObjectURL(lastUrl);
+        lastUrl = URL.createObjectURL(blob);
+        var a = document.createElement('a');
+        a.href = lastUrl; a.download = out.filename;
+        document.body.appendChild(a); a.click(); a.remove();
+
+        var ok = document.getElementById('ok');
+        ok.style.display = 'block';
+        ok.textContent = 'Built ' + out.count + ' slides. Download started: ' + out.filename;
+        document.getElementById('idle').style.display = 'none';
+        var ol = document.getElementById('outline'); ol.innerHTML = '';
+        out.spec.slides.forEach(function(s){
+          var li = document.createElement('li');
+          var t = document.createElement('span'); t.className='t'; t.textContent = (TYPES[s.type]||s.type);
+          var d = document.createElement('span'); d.textContent = s.title || s.number || '';
+          li.appendChild(t); li.appendChild(d); ol.appendChild(li);
+        });
+        document.getElementById('dlwrap').innerHTML =
+          '<a class="dl" href="' + lastUrl + '" download="' + out.filename + '">Download again</a>';
+      } catch (err) {
+        document.getElementById('ok').style.display = 'block';
+        document.getElementById('ok').textContent = 'Could not build: ' + err.message;
+      }
+      btn.disabled = false; btn.textContent = "Build and download";
+    }, 30);
+  });
+})();
+</script>
+</body>
+</html>
+<script async src="/.netlify/scripts/hud?variant=public" data-nf-variant="public" data-netlify-site-id="3b4554cc-d5c9-49ad-92ed-3991536dd8a6" data-app-host="app.netlify.com" data-account-tier="free"></script>
